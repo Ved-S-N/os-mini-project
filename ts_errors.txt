@@ -1,0 +1,20 @@
+src/App.tsx(1,8): error TS6133: 'React' is declared but its value is never read.
+src/App.tsx(7,10): error TS1484: 'Configuration' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/components/ConfigPanel.tsx(2,10): error TS1484: 'Configuration' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/components/ControlPanel.tsx(2,29): error TS6133: 'RotateCcw' is declared but its value is never read.
+src/components/SimulationView.tsx(2,10): error TS1484: 'Configuration' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/components/SimulationView.tsx(2,25): error TS1484: 'SimulationState' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/components/SimulationView.tsx(2,42): error TS1484: 'SimulationStage' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/components/SimulationView.tsx(20,3): error TS6133: 'currentAddress' is declared but its value is never read.
+src/components/SimulationView.tsx(27,9): error TS6133: 'renderVirtualMemory' is declared but its value is never read.
+src/components/StatisticsPanel.tsx(2,10): error TS1484: 'Stats' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/hooks/useVirtualMemorySimulator.ts(1,33): error TS6133: 'useRef' is declared but its value is never read.
+src/hooks/useVirtualMemorySimulator.ts(2,10): error TS1484: 'Configuration' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/hooks/useVirtualMemorySimulator.ts(2,25): error TS1484: 'SimulationStage' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/hooks/useVirtualMemorySimulator.ts(2,42): error TS1484: 'SimulationState' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/hooks/useVirtualMemorySimulator.ts(2,59): error TS1484: 'PhysicalFrame' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/hooks/useVirtualMemorySimulator.ts(2,74): error TS1484: 'TLBEntry' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/hooks/useVirtualMemorySimulator.ts(2,84): error TS1484: 'PageTableEntry' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/hooks/useVirtualMemorySimulator.ts(6,6): error TS6196: 'StepAction' is declared but never used.
+src/utils/Algorithms.ts(1,10): error TS1484: 'TLBEntry' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/utils/Algorithms.ts(1,20): error TS1484: 'PhysicalFrame' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
